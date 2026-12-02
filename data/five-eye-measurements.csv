@@ -1,0 +1,4 @@
+set,images,min_ratio,max_ratio,individual_readings,method
+All images,22,1.2306,1.6378,,One 68-point detector and one threshold; inner-corner distance 39-42 divided by mean of eye widths 36-39 and 42-45
+Human photographs,20,1.2306,1.6004,,Subset of the 22 images
+Classical statues,2,1.5487,1.6378,"1.5487; 1.6378",Subset of the 22 images; both readings fall inside the human photograph range
